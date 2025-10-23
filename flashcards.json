@@ -1,0 +1,36 @@
+[
+    {
+        "name": "Capital Cities",
+        "cards": [
+            {
+                "front": "Malawi",
+                "back": "Lilongwe"
+            },
+            {
+                "front": "Zambia",
+                "back": "Lusaka"
+            },
+            {
+                "front": "Tanzania",
+                "back": "Dodoma"
+            }
+        ]
+    },
+    {
+        "name": "Basic Math",
+        "cards": [
+            {
+                "front": "2 + 2",
+                "back": "4"
+            },
+            {
+                "front": "5 * 5",
+                "back": "25"
+            },
+            {
+                "front": "10 / 2",
+                "back": "5"
+            }
+        ]
+    }
+]

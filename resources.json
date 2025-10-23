@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Khan Academy",
+    "url": "https://www.khanacademy.org/",
+    "description": "A non-profit educational organization that provides free, world-class education for anyone, anywhere."
+  },
+  {
+    "title": "Coursera",
+    "url": "https://www.coursera.org/",
+    "description": "An online learning platform that offers courses, specializations, and degrees from top universities and companies."
+  },
+  {
+    "title": "edX",
+    "url": "https://www.edx.org/",
+    "description": "An online learning destination and MOOC provider, offering high-quality courses from the world’s best universities and institutions to learners everywhere."
+  },
+  {
+    "title": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/",
+    "description": "A library of over 60,000 free eBooks, with a focus on older works for which U.S. copyright has expired."
+  }
+]

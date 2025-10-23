@@ -1,0 +1,29 @@
+[
+  {
+    "question": "What is the capital of Malawi?",
+    "answers": {
+      "a": "Lilongwe",
+      "b": "Blantyre",
+      "c": "Mzuzu"
+    },
+    "correctAnswer": "a"
+  },
+  {
+    "question": "Which of the following is a major lake in Malawi?",
+    "answers": {
+      "a": "Lake Victoria",
+      "b": "Lake Tanganyika",
+      "c": "Lake Malawi"
+    },
+    "correctAnswer": "c"
+  },
+  {
+    "question": "What is the official language of Malawi?",
+    "answers": {
+      "a": "Chichewa",
+      "b": "English",
+      "c": "Tumbuka"
+    },
+    "correctAnswer": "b"
+  }
+]

@@ -241,3 +241,115 @@ input:checked + .slider:before {
     margin-bottom: 0.5rem;
 }
 
+
+/* AI Chat */
+.ai-chat-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.ai-chat-header h2 {
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.ai-chat-header p {
+    font-size: 1.1rem;
+    color: var(--secondary-color);
+    margin-top: 0.5rem;
+}
+
+.ai-avatar-container {
+    margin: 2.5rem 0;
+}
+
+.ai-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #8e44ad, #3498db);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    animation: pulse 2s infinite ease-in-out;
+    box-shadow: 0 0 20px rgba(142, 68, 173, 0.5);
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.avatar-eye {
+    width: 15px;
+    height: 15px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.suggestion-chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.suggestion-chip {
+    background-color: var(--surface-color);
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    padding: 0.75rem 1.25rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.2s ease;
+}
+
+.suggestion-chip:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.chat-input-area {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    background-color: var(--surface-color);
+    border-radius: 30px;
+    padding: 0.5rem;
+    box-shadow: var(--shadow-md);
+}
+
+.chat-input-area input {
+    flex: 1;
+    border: none;
+    background: none;
+    outline: none;
+    padding: 0 1rem;
+    font-size: 1rem;
+}
+
+.add-btn, .mic-btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+

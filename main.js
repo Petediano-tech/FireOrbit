@@ -4,6 +4,7 @@ import { Resources } from './Resources.js';
 import { Flashcards } from './Flashcards.js';
 import { Settings } from './Settings.js';
 import { PDFViewer } from './PDFViewer.js';
+import { AIChat } from './AIChat.js';
 
 document.addEventListener('DOMContentLoaded', () => {
     const appContainer = document.getElementById('app-container');
@@ -15,6 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const routes = {
         'nav-quiz-btn': { loader: () => new Quiz(appContainer), title: 'Quiz' },
         'nav-notes-btn': { loader: () => new Notes(appContainer), title: 'My Notes' },
+        'nav-ai-chat-btn': { loader: () => new AIChat(appContainer), title: 'AI Assistant' },
         'nav-flashcards-btn': { loader: () => new Flashcards(appContainer), title: 'Flashcards' },
         'nav-resources-btn': { loader: () => new Resources(appContainer), title: 'Resources' },
         'nav-pdf-btn': { loader: () => new PDFViewer(appContainer), title: 'PDF Viewer' }
